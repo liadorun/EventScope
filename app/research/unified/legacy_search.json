@@ -1,0 +1,33 @@
+{
+  "search_terms": {
+    "core": [
+      "merger agreement",
+      "in cash",
+      "shareholders",
+      "acquisition"
+    ],
+    "L02": [
+      "special meeting",
+      "proposal",
+      "stockholders",
+      "recommended"
+    ],
+    "L03": [
+      "termination fee",
+      "standalone",
+      "unaffected price"
+    ],
+    "L04": [
+      "waiting period",
+      "closing",
+      "consummation",
+      "regulatory approvals"
+    ],
+    "L05": [
+      "per share",
+      "closing price",
+      "spread"
+    ]
+  },
+  "read_limit": 10
+}

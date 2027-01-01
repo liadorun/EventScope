@@ -1,0 +1,15 @@
+{
+  "schema": "research_config.v1",
+  "model": "offline",
+  "research_protocol": "research.v1",
+  "planner": "team_workflow",
+  "cash_experiment": false,
+  "rpm": 10,
+  "timeout": 240,
+  "output": 4096,
+  "calls_per_filing": 20,
+  "recap_ids": [],
+  "full_text_max_chars": 80000,
+  "review_focus": "核对证据、变化与仍未解决的问题。不能将未读到解释为公司未披露。",
+  "show_spread": true
+}
